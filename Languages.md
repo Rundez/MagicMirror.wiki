@@ -5,4 +5,5 @@ If you want to contribute, you dont really need to know any code at all. Half of
 
 ## If you want to learn HTML, JS, Python and CSS
 Here are some links to someplace where you can learn the diffrent languages we use
-[Codeacademy](https://www.codecademy.com/)
+
+* [Codeacademy](https://www.codecademy.com/)
