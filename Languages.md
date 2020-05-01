@@ -8,3 +8,4 @@ Here are some links to someplace where you can learn the diffrent languages we u
 
 * [Codeacademy](https://www.codecademy.com/)
 * [Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [Python docs](https://docs.python.org/3/tutorial/)
