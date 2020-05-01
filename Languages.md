@@ -3,3 +3,6 @@ Thats why we in this program use html trought templates, css for the front-end d
 
 If you want to contribute, you dont really need to know any code at all. Half of the process is to learn and if you try doing what you want to do, while being able to do it a safe space. If you even study the code you might come over some small puzzles giving you a pointer in how much there is to learn. 
 
+## If you want to learn HTML, JS, Python and CSS
+Here are some links to someplace where you can learn the diffrent languages we use
+[Codeacademy](https://www.codecademy.com/)
