@@ -1,4 +1,4 @@
-Welcome to the MagicMirror wiki!
+### Welcome to the MagicMirror wiki!
 
 To the right you will find information about some of the aspects of the project, like installation, hardware requirements etc. 
 
